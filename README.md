@@ -50,8 +50,4 @@ I write about product strategy and the messy reality of building things.
 
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sharathsatish&show_icons=true&hide_border=true&theme=default)
-
----
-
 NITK Surathkal '07 · Stanford GSB LEAD
