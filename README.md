@@ -15,6 +15,9 @@ I still build. I use AI to prototype and pressure-test product thinking: what's 
 
 ## What I'm Building
 
+### [ai-build-kit](https://github.com/sharathsatish/ai-build-kit)
+Spec-driven AI toolkit for solo developers and small teams. 11 evaled skills (including guardrail skills with enforcement sections), 11 SDLC slash commands, a connected spec chain from problem statement to deployment, and CI that enforces conventions identically to your local setup. Installable as a single Claude Code plugin.
+
 ### [autotune](https://github.com/sharathsatish/autotune)
 Human-in-the-loop bootstrapper for tuning AI assets — prompts, skills, agents, instructions, scripts, and workflows. Calibrates an evaluator from your own judgments, then runs a targeted mutation loop with your approval before applying changes.
 
@@ -23,12 +26,6 @@ Orchestrates a full feature lifecycle with human-in-the-loop gates across all Sp
 
 ### [prompt-craft](https://github.com/sharathsatish/prompt-craft)
 A comprehensive library of prompt engineering techniques and AI-assisted development workflows. Both a learning resource and a practical toolkit.
-
----
-
-## Coming Soon
-
-AI assets for PMs and builders who want to do better than vibe coding — tools, prompts, and frameworks that bring rigour to the build: spec-driven development, professional engineering practices, and the discipline to ship something that actually holds up.
 
 ---
 
