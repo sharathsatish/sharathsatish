@@ -1,50 +1,35 @@
 # Sharath Satish
 
-20 years building software and leading teams — from Employee #2 at a startup to distributed platforms at Microsoft handling millions of transactions. The job has always been the same: figure out what actually matters, cut everything else, and make it work for the customer.
+I'm Chief Product Officer at [Digital Blanket](https://digitalblanket.ai).
 
-I speak engineering with engineers, product with PMs, and business with leadership — not because I've studied all three, but because I've done all three. That range means I evaluate priority differently: total cost, not just projected business impact.
+## What we do at Digital Blanket
 
-> Outcomes over output. Tech debt belongs on the product roadmap, not a backlog that never gets prioritized.
+We help buildings run on live data instead of guesswork. Building systems, maintenance and workplace sit on one platform, with AI that finds problems, gets them fixed and proves the result.
 
-**Currently at Microsoft** — product strategy for the commerce data platform and AI product strategy catalyst: moved a 100+ person PM org from 8% to 80% AI adoption in 6 months.  
-**Previously at ThoughtWorks** — trusted technical advisor to Fortune 500 CxOs, leading $30MM+ engagements and 500+ engineers.
+- **Building operations.** Monitor and control equipment, energy and water from the systems you already have.
+- **Maintenance.** Alarms and requests become jobs, closed with proof the work was done.
+- **Workplace.** Plan, book and right-size space based on how it's really used.
 
-I still build. I use AI to prototype and pressure-test product thinking: what's the minimum functionality that solves the problem? What can we cut and still ship something a customer would use?
+It's used for offices and campuses, data centres, warehouses, malls, airports and factories. 75M+ sq. ft. under management.
 
----
+## What I'm building there
 
-## What I'm Building
+- A new version of the product's interface
+- The platform's move toward containers, with automated deployments and site data monitoring
+- Unit tests across a large, long-running codebase, written with AI agents
+- A learning path and ground rules for using AI in daily work
 
-### [ai-build-kit](https://github.com/sharathsatish/ai-build-kit)
-Spec-driven AI toolkit for solo developers and small teams. 11 evaled skills (including guardrail skills with enforcement sections), 11 SDLC slash commands, a connected spec chain from problem statement to deployment, and CI that enforces conventions identically to your local setup. Installable as a single Claude Code plugin.
+## What I build on my own
 
-### [autotune](https://github.com/sharathsatish/autotune)
-Human-in-the-loop bootstrapper for tuning AI assets — prompts, skills, agents, instructions, scripts, and workflows. Calibrates an evaluator from your own judgments, then runs a targeted mutation loop with your approval before applying changes.
+- [autotune](https://github.com/sharathsatish/autotune): human-in-the-loop tuning for AI assets such as prompts, skills and agents
+- [ai-build-kit](https://github.com/sharathsatish/ai-build-kit): an AI toolkit for professional software development
+- [spec-kit-fleet](https://github.com/sharathsatish/spec-kit-fleet): runs a full feature lifecycle with human review gates, listed in the GitHub Spec Kit community catalog
+- [prompt-craft](https://github.com/sharathsatish/prompt-craft): prompt engineering techniques and AI-assisted development workflows
 
-### [spec-kit-fleet](https://github.com/sharathsatish/spec-kit-fleet)
-Orchestrates a full feature lifecycle with human-in-the-loop gates across all SpecKit phases — from requirements through deployment.
+## Before this
 
-### [prompt-craft](https://github.com/sharathsatish/prompt-craft)
-A comprehensive library of prompt engineering techniques and AI-assisted development workflows. Both a learning resource and a practical toolkit.
-
----
-
-## Results
-
-- **8% → 80%** AI adoption across a 100+ person PM organization in 6 months
-- **96% and 99%+** performance improvements on platforms serving thousands of partners
-- **11+ years** leading PM teams, engineering teams, and cross-functional groups
-- Turned around underperformers through coaching, not PIPs
-
----
+19 years in enterprise software. Principal Product Manager at Microsoft, where I contributed to taking a 100+ person PM org from 8% to 80% AI adoption in 6 months. Before that, seven years at ThoughtWorks, and Employee #2 in engineering at MiQ.
 
 ## Writing
 
-I write about product strategy and the messy reality of building things.
-
-[![Substack](https://img.shields.io/badge/Substack-Product_Forward-orange?style=flat&logo=substack)](https://productforward.substack.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sharathsatish-blue?style=flat&logo=linkedin)](https://linkedin.com/in/sharathsatish)
-
----
-
-NITK Surathkal '07 · Stanford GSB LEAD
+[Product Forward on Substack](https://productforward.substack.com/) and [LinkedIn](https://linkedin.com/in/sharathsatish).
